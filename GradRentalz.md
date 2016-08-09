@@ -16,6 +16,10 @@ Putting code tracking stuff in here.
 **Register Page** 
 - color Scheme
 
+**Navigation Slider**
+- Photo placeholder
+- List of Options (Browse, Sell your items, Profile, Chat, Categories, etc)
+
 **Splash Page**
 - Logo and Background
 
