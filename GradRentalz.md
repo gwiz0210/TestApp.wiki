@@ -1,13 +1,13 @@
 Putting code tracking stuff in here. 
 
-**What we have:**
+# **What we have:**
 
 - Login page
 - Register Page
 - Navigation Slider
 
 
-**What we Need:**
+# **What we Need:**
 
 **Login Page**
 -  color scheme
