@@ -7,28 +7,28 @@ Putting code tracking stuff in here.
 - Navigation Slider
 
 
-**What we Need: **
+**What we Need:**
 
-Login Page
+**Login Page**
 -  color scheme
 - sign up buttons using Facebook/ Google Plus
 
-Register Page 
+**Register Page** 
 - color Scheme
 
-Splash Page
+**Splash Page**
 - Logo and Background
 
-Tutorial Pages
+**Tutorial Pages**
 - three screen activities
 - text for each screen
 
-Profile Page
+**Profile Page**
 - Two Tabs?
    1. Sell
    2. Buy
 
-Toolbar
+**Toolbar**
 - Center: Gradrentalz
 - Far right:Search icon to the 
 - Left of "Gradrentalz": filter icon
