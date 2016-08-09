@@ -1,0 +1,32 @@
+Putting code tracking stuff in here. 
+
+**What we have:**
+
+- Login page
+- Register Page
+- Navigation Slider
+
+
+**What we Need: **
+
+Login Page
+-  color scheme
+- sign up buttons using Facebook/ Google Plus
+
+Register Page 
+- color Scheme
+
+Splash Page
+- Logo and Background
+
+Tutorial Pages
+- three screen activities
+- text for each screen
+
+Profile Page
+- Two Tabs?
+   1. Sell
+   2. Buy
+
+
+
