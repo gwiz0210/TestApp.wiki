@@ -28,5 +28,11 @@ Profile Page
    1. Sell
    2. Buy
 
+Toolbar
+- Center: Gradrentalz
+- Far right:Search icon to the 
+- Left of "Gradrentalz": filter icon
+- Far Left: Navigation toggle
+
 
 
